@@ -1,7 +1,7 @@
 import { IconLinkedIn, IconGitHub, IconTwitter, IconArrowUpRight } from "../components/icons/Icons";
 
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/andr%C3%A9s-mi%C3%B1o-27319814a/", Icon: IconLinkedIn },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/andres-mino/", Icon: IconLinkedIn },
   { label: "GitHub", href: "https://github.com/asmino1701", Icon: IconGitHub },
   { label: "X", href: "https://x.com/aminoDR", Icon: IconTwitter },
 ];
